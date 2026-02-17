@@ -91,29 +91,29 @@ class UserManager {
   }
 
   findMatch(searcher: User): User | undefined {
-    const candidates = this.getSearchingUsers().filter(user => 
-      user.id !== searcher.id && 
+    const candidates = this.getSearchingUsers().filter(user =>
+      user.id !== searcher.id &&
       !user.chatPartner &&
       this.isCompatible(searcher, user)
     );
-    
-    return candidates.length > 0 ? candidates[0] : undefined;
+
+    if (candidates.length === 0) return undefined;
+
+    const randomIndex = Math.floor(Math.random() * candidates.length);
+    return candidates[randomIndex];
   }
 
   private isCompatible(user1: User, user2: User): boolean {
-    if (user1.searchPreference === 'random' && user2.searchPreference === 'random') {
-      return true;
-    }
-    
-    if (user1.searchPreference === 'male' && user2.gender === 'male') {
-      return user2.searchPreference === 'random' || user2.searchPreference === 'female';
-    }
-    
-    if (user1.searchPreference === 'female' && user2.gender === 'female') {
-      return user2.searchPreference === 'random' || user2.searchPreference === 'male';
-    }
-    
-    return false;
+    const user1Pref = user1.searchPreference ?? 'random';
+    const user2Pref = user2.searchPreference ?? 'random';
+
+    return this.preferenceMatches(user1Pref, user2.gender) &&
+      this.preferenceMatches(user2Pref, user1.gender);
+  }
+
+  private preferenceMatches(preference: 'random' | 'male' | 'female', partnerGender: 'male' | 'female'): boolean {
+    if (preference === 'random') return true;
+    return preference === partnerGender;
   }
 
   startChat(user1Id: number, user2Id: number): void {

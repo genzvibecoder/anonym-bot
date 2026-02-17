@@ -200,14 +200,6 @@ class AnonymousChatBot {
         await this.startSearch(ctx, 'female');
         return;
       }
-      if (text === messages.commands.clear_data_button && config.settings.test_mode) {
-        await this.userManager.clearAllData();
-        await ctx.reply(messages.admin.data_cleared);
-        setTimeout(() => {
-          this.showSearchMenu(ctx);
-        }, 2000);
-        return;
-      }
     }
 
     // Handle chat control buttons
@@ -245,11 +237,6 @@ class AnonymousChatBot {
       [messages.search.random],
       [messages.search.male_only, messages.search.female_only]
     ];
-
-    // Добавляем кнопку очистки данных в тестовом режиме
-    if (config.settings.test_mode) {
-      buttons.push([messages.commands.clear_data_button]);
-    }
 
     const keyboard = Markup.keyboard(buttons).resize();
     await ctx.reply(messages.search.menu_title, keyboard);

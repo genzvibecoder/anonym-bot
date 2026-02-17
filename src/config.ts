@@ -1,4 +1,7 @@
+import * as dotenv from 'dotenv';
 import * as config from '../config/bot-config.json';
+
+dotenv.config();
 
 export interface User {
   id: number;
@@ -90,4 +93,26 @@ export interface BotConfig {
   };
 }
 
-export default config as BotConfig;
+const parseAdminIds = (value?: string): number[] | undefined => {
+  if (!value) return undefined;
+  const ids = value
+    .split(',')
+    .map(part => part.trim())
+    .filter(Boolean)
+    .map(part => Number(part))
+    .filter(id => Number.isFinite(id) && id > 0);
+
+  return ids.length > 0 ? ids : undefined;
+};
+
+const envAdminIds = parseAdminIds(process.env.ADMIN_IDS || process.env.ADMIN_ID);
+
+const resolvedConfig: BotConfig = {
+  ...(config as BotConfig),
+  settings: {
+    ...(config as BotConfig).settings,
+    admin_ids: envAdminIds ?? (config as BotConfig).settings.admin_ids
+  }
+};
+
+export default resolvedConfig;
