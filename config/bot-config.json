@@ -1,0 +1,112 @@
+{
+  "bot": {
+    "token": "8406813093:AAEwdG345gEfcTQkOnLvbffQwzm9SoH_kQc",
+    "polling": true
+  },
+  "messages": {
+    "ru": {
+      "start": "🎭 Добро пожаловать в анонимный чат!",
+      "language_selection": "🌐 Выберите язык / Tilni tanlang:",
+      "registration": {
+        "gender_request": "👤 Выберите ваш пол:",
+        "age_request": "🎂 Укажите ваш возраст (от 14 до 99):",
+        "age_invalid": "⚠️ Пожалуйста, введите корректный возраст от 14 до 99.",
+        "registration_complete": "✅ Регистрация завершена успешно!"
+      },
+      "search": {
+        "menu_title": "💬 Выберите с кем вы хотите общаться:",
+        "random": "🎲 Случайный собеседник",
+        "male_only": "👨 Только мужчины",
+        "female_only": "👩 Только женщины",
+        "searching": "🔍 Ищем собеседника...",
+        "found": "🎉 Собеседник найден! Можете начинать общение.",
+        "not_found": "😔 Собеседник не найден. Попробуйте позже.",
+        "already_searching": "⏳ Вы уже в поиске собеседника."
+      },
+      "chat": {
+        "partner_left": "👋 Ваш собеседник покинул чат.",
+        "you_left": "✋ Вы покинули чат.",
+        "stop_chat": "❌ Завершить чат",
+        "new_search": "🔍 Новый поиск"
+      },
+      "admin": {
+        "data_cleared": "🗑️ Все данные бота очищены!",
+        "stats": "📊 Статистика бота:\nВсего пользователей: {total}\nАктивных чатов: {active_chats}\nВ поиске: {searching}"
+      },
+      "commands": {
+        "stop_not_in_chat": "❌ Вы не находитесь в чате.",
+        "help": "💡 Доступные команды:\n/start - начать работу с ботом\n/stop - завершить текущий чат\n/next - найти нового собеседника",
+        "instructions": "💡 Используйте команды /stop для завершения чата или /next для поиска нового собеседника",
+        "no_permissions": "❌ У вас нет прав для выполнения этой команды.",
+        "clear_data_button": "🗑️ Очистить данные (тест)"
+      },
+      "errors": {
+        "not_registered": "❌ Вы не зарегистрированы. Используйте /start для регистрации.",
+        "unknown_command": "❓ Неизвестная команда."
+      }
+    },
+    "uz": {
+      "start": "🎭 Anonim chatga xush kelibsiz!",
+      "language_selection": "🌐 Выберите язык / Tilni tanlang:",
+      "registration": {
+        "gender_request": "👤 Jinsingizni tanlang:",
+        "age_request": "🎂 Yoshingizni kiriting (14 dan 99 gacha):",
+        "age_invalid": "⚠️ Iltimos, 14 dan 99 gacha bo'lgan to'g'ri yoshni kiriting.",
+        "registration_complete": "✅ Ro'yxatdan o'tish muvaffaqiyatli yakunlandi!"
+      },
+      "search": {
+        "menu_title": "💬 Kim bilan suhbatlashmoqchisiz:",
+        "random": "🎲 Tasodifiy suhbatdosh",
+        "male_only": "👨 Faqat erkaklar",
+        "female_only": "👩 Faqat ayollar",
+        "searching": "🔍 Suhbatdosh qidirilmoqda...",
+        "found": "🎉 Suhbatdosh topildi! Muloqotni boshlashingiz mumkin.",
+        "not_found": "😔 Suhbatdosh topilmadi. Keyinroq urinib ko'ring.",
+        "already_searching": "⏳ Siz allaqachon suhbatdosh qidiryapsiz."
+      },
+      "chat": {
+        "partner_left": "👋 Sizning suhbatdoshingiz chatni tark etdi.",
+        "you_left": "✋ Siz chatni tark etdingiz.",
+        "stop_chat": "❌ Chatni yakunlash",
+        "new_search": "🔍 Yangi qidiruv"
+      },
+      "admin": {
+        "data_cleared": "🗑️ Bot ma'lumotlari tozalandi!",
+        "stats": "📊 Bot statistikasi:\nJami foydalanuvchilar: {total}\nFaol chatlar: {active_chats}\nQidirishda: {searching}"
+      },
+      "commands": {
+        "stop_not_in_chat": "❌ Siz hozir chatda emassiz.",
+        "help": "💡 Mavjud buyruqlar:\n/start - botni ishga tushirish\n/stop - joriy chatni yakunlash\n/next - yangi suhbatdosh topish",
+        "instructions": "💡 Chatni yakunlash uchun /stop yoki yangi suhbatdosh topish uchun /next buyruqlaridan foydalaning",
+        "no_permissions": "❌ Sizda bu buyruqni bajarish huquqi yo'q.",
+        "clear_data_button": "🗑️ Ma'lumotlarni tozalash (test)"
+      },
+      "errors": {
+        "not_registered": "❌ Siz ro'yxatdan o'tmagansiz. Ro'yxatdan o'tish uchun /start dan foydalaning.",
+        "unknown_command": "❓ Noma'lum buyruq."
+      }
+    }
+  },
+  "settings": {
+    "min_age": 14,
+    "max_age": 99,
+    "search_timeout": 30000,
+    "max_search_attempts": 5,
+    "admin_ids": [123456789],
+    "test_mode": true
+  },
+  "genders": {
+    "ru": {
+      "male": "👨 Мужской",
+      "female": "👩 Женский"
+    },
+    "uz": {
+      "male": "👨 Erkak",
+      "female": "👩 Ayol"
+    }
+  },
+  "languages": {
+    "ru": "🇷🇺 Русский",
+    "uz": "🇺🇿 O'zbekcha"
+  }
+}

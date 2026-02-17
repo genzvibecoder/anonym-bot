@@ -1,0 +1,31 @@
+{
+  "name": "telegram-anonymous-chat-bot",
+  "version": "1.0.0",
+  "description": "Anonymous chat bot for Telegram with gender and age preferences",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "anonymous",
+    "chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "pg": "^8.16.3",
+    "telegraf": "^4.15.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@types/pg": "^8.15.6",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  }
+}
